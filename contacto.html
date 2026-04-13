@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto · Lumière Wedding Planning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/contacto.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+  <canvas class="particles" id="particles"></canvas>
+
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-l">L</span>umière</a>
+    <button class="nav__burger" id="navBurger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html" class="nav__link">Inicio</a></li>
+      <li><a href="servicios.html" class="nav__link">Servicios</a></li>
+      <li><a href="galeria.html" class="nav__link">Galería</a></li>
+      <li><a href="nosotros.html" class="nav__link">Nosotros</a></li>
+      <li><a href="contacto.html" class="nav__link active nav__link--cta">Cotizar Boda</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-hero page-hero--short">
+    <div class="page-hero__bg">
+      <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1600&q=80" alt="Contacto" />
+      <div class="page-hero__overlay"></div>
+    </div>
+    <div class="page-hero__content">
+      <span class="label reveal-up">Hablemos</span>
+      <h1 class="reveal-up" style="animation-delay:.1s">Cotiza tu<br /><em>Boda</em></h1>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="contact-section__inner">
+
+      <!-- Info lateral -->
+      <div class="contact-info reveal-up">
+        <h2>Empecemos a <em>crear</em></h2>
+        <p>Cuéntanos sobre tu visión y te responderemos en menos de 24 horas con una propuesta personalizada.</p>
+
+        <div class="contact-info__items">
+          <div class="contact-info__item">
+            <span class="contact-info__icon">✦</span>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/5214440000000">+52 444 000 0000</a>
+            </div>
+          </div>
+          <div class="contact-info__item">
+            <span class="contact-info__icon">◇</span>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:hola@lumiere.mx">hola@lumiere.mx</a>
+            </div>
+          </div>
+          <div class="contact-info__item">
+            <span class="contact-info__icon">○</span>
+            <div>
+              <strong>Instagram</strong>
+              <a href="https://instagram.com">@lumiere.mx</a>
+            </div>
+          </div>
+          <div class="contact-info__item">
+            <span class="contact-info__icon">△</span>
+            <div>
+              <strong>Ubicación</strong>
+              <span>San Luis Potosí, México</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-info__note">
+          <p>Consulta inicial <strong>sin costo</strong></p>
+          <p>Respuesta en menos de 24 horas</p>
+        </div>
+      </div>
+
+      <!-- Formulario -->
+      <form class="contact-form reveal-up" id="contactForm" style="animation-delay:.2s" action="https://formspree.io/f/yourformid" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre">Tu nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Valentina García" required />
+          </div>
+          <div class="form-group">
+            <label for="pareja">Nombre de tu pareja</label>
+            <input type="text" id="pareja" name="pareja" placeholder="Andrés López" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="hola@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="telefono">WhatsApp</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="+52 444 000 0000" />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fecha">Fecha aproximada</label>
+            <input type="date" id="fecha" name="fecha" />
+          </div>
+          <div class="form-group">
+            <label for="invitados">Número de invitados</label>
+            <select id="invitados" name="invitados">
+              <option value="">Seleccionar</option>
+              <option value="menos50">Menos de 50</option>
+              <option value="50-100">50 – 100</option>
+              <option value="100-200">100 – 200</option>
+              <option value="mas200">Más de 200</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="destino">Destino deseado</label>
+          <select id="destino" name="destino">
+            <option value="">Seleccionar</option>
+            <option value="slp">San Luis Potosí</option>
+            <option value="tulum">Tulum / Riviera Maya</option>
+            <option value="sanmiguel">San Miguel de Allende</option>
+            <option value="valle">Valle de Guadalupe</option>
+            <option value="otro">Otro destino</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="servicio">Servicio de interés</label>
+          <select id="servicio" name="servicio">
+            <option value="">Seleccionar</option>
+            <option value="completo">Planeación Completa</option>
+            <option value="creativo">Dirección Creativa</option>
+            <option value="destino">Boda de Destino</option>
+            <option value="dia">Coordinación del Día</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="mensaje">Cuéntanos tu visión</label>
+          <textarea id="mensaje" name="mensaje" placeholder="¿Qué sueñan para su boda? Colores, ambiente, sensaciones..." rows="5"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--gold btn--full">
+          Enviar solicitud
+        </button>
+
+        <p class="form-note">Al enviar, aceptas que nos comuniquemos contigo sobre tu solicitud. Sin spam, prometido.</p>
+      </form>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo"><span class="nav__logo-l">L</span>umière</span>
+        <p>Wedding Planning & Creative Direction</p>
+        <p>San Luis Potosí · México</p>
+      </div>
+      <div class="footer__links">
+        <h4>Navegación</h4>
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="galeria.html">Galería</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer__contact">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/5214440000000">WhatsApp</a>
+        <a href="mailto:hola@lumiere.mx">hola@lumiere.mx</a>
+        <a href="https://instagram.com">@lumiere.mx</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Lumière · Todos los derechos reservados</p>
+      <p>Diseñado por <strong>Atlas Web</strong></p>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+</html>

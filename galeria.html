@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería · Lumière Wedding Planning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/galeria.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+  <canvas class="particles" id="particles"></canvas>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose">×</button>
+    <button class="lightbox__prev" id="lightboxPrev">‹</button>
+    <button class="lightbox__next" id="lightboxNext">›</button>
+    <div class="lightbox__img-wrap">
+      <img src="" alt="" id="lightboxImg" />
+      <div class="lightbox__caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-l">L</span>umière</a>
+    <button class="nav__burger" id="navBurger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html" class="nav__link">Inicio</a></li>
+      <li><a href="servicios.html" class="nav__link">Servicios</a></li>
+      <li><a href="galeria.html" class="nav__link active">Galería</a></li>
+      <li><a href="nosotros.html" class="nav__link">Nosotros</a></li>
+      <li><a href="contacto.html" class="nav__link nav__link--cta">Cotizar Boda</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero__bg">
+      <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=80" alt="Galería" />
+      <div class="page-hero__overlay"></div>
+    </div>
+    <div class="page-hero__content">
+      <span class="label reveal-up">Trabajo selecto</span>
+      <h1 class="reveal-up" style="animation-delay:.1s">Nuestra<br /><em>Galería</em></h1>
+    </div>
+  </section>
+
+  <!-- Filtros -->
+  <section class="gallery-section">
+    <div class="gallery-filters reveal-up">
+      <button class="gal-filter active" data-filter="todos">Todos</button>
+      <button class="gal-filter" data-filter="tulum">Tulum</button>
+      <button class="gal-filter" data-filter="slp">San Luis Potosí</button>
+      <button class="gal-filter" data-filter="valle">Valle de Guadalupe</button>
+      <button class="gal-filter" data-filter="sanmiguel">San Miguel</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+
+      <div class="gal-item reveal-up" data-cat="tulum" data-caption="Camila & Diego · Tulum">
+        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&q=80" alt="Boda Tulum" />
+        <div class="gal-item__overlay">
+          <span>Camila & Diego</span>
+          <small>Tulum</small>
+        </div>
+      </div>
+
+      <div class="gal-item reveal-up" data-cat="slp" data-caption="Sofía & Mateo · San Luis Potosí" style="animation-delay:.1s">
+        <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800&q=80" alt="Boda SLP" />
+        <div class="gal-item__overlay">
+          <span>Sofía & Mateo</span>
+          <small>San Luis Potosí</small>
+        </div>
+      </div>
+
+      <div class="gal-item reveal-up" data-cat="valle" data-caption="Ana & Luis · Valle de Guadalupe" style="animation-delay:.2s">
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=800&q=80" alt="Boda Valle" />
+        <div class="gal-item__overlay">
+          <span>Ana & Luis</span>
+          <small>Valle de Guadalupe</small>
+        </div>
+      </div>
+
+      <div class="gal-item reveal-up" data-cat="sanmiguel" data-caption="Valeria & Andrés · San Miguel de Allende" style="animation-delay:.1s">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80" alt="Boda San Miguel" />
+        <div class="gal-item__overlay">
+          <span>Valeria & Andrés</span>
+          <small>San Miguel de Allende</small>
+        </div>
+      </div>
+
+      <div class="gal-item reveal-up" data-cat="tulum" data-caption="Isabella & Carlos · Tulum" style="animation-delay:.2s">
+        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800&q=80" alt="Boda Tulum 2" />
+        <div class="gal-item__overlay">
+          <span>Isabella & Carlos</span>
+          <small>Tulum</small>
+        </div>
+      </div>
+
+      <div class="gal-item reveal-up" data-cat="slp" data-caption="Mariana & Roberto · San Luis Potosí" style="animation-delay:.3s">
+        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800&q=80" alt="Boda SLP 2" />
+        <div class="gal-item__overlay">
+          <span>Mariana & Roberto</span>
+          <small>San Luis Potosí</small>
+        </div>
+      </div>
+
+      <div class="gal-item reveal-up" data-cat="valle" data-caption="Fernanda & Miguel · Valle de Guadalupe" style="animation-delay:.1s">
+        <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=800&q=80" alt="Boda Valle 2" />
+        <div class="gal-item__overlay">
+          <span>Fernanda & Miguel</span>
+          <small>Valle de Guadalupe</small>
+        </div>
+      </div>
+
+      <div class="gal-item reveal-up" data-cat="sanmiguel" data-caption="Daniela & Héctor · San Miguel de Allende" style="animation-delay:.2s">
+        <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=800&q=80" alt="Boda San Miguel 2" />
+        <div class="gal-item__overlay">
+          <span>Daniela & Héctor</span>
+          <small>San Miguel de Allende</small>
+        </div>
+      </div>
+
+      <div class="gal-item reveal-up" data-cat="tulum" data-caption="Paulina & Emilio · Tulum" style="animation-delay:.3s">
+        <img src="https://images.unsplash.com/photo-1478146059778-26028b07395a?w=800&q=80" alt="Boda Tulum 3" />
+        <div class="gal-item__overlay">
+          <span>Paulina & Emilio</span>
+          <small>Tulum</small>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-section__bg">
+      <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=1600&q=80" alt="CTA" />
+      <div class="cta-section__overlay"></div>
+    </div>
+    <div class="cta-section__content reveal-up">
+      <span class="label">¿Lista para empezar?</span>
+      <h2>Tu historia comienza aquí.</h2>
+      <p>Cuéntanos sobre tu boda ideal y creemos algo extraordinario juntos.</p>
+      <a href="contacto.html" class="btn btn--gold">Cotizar mi boda</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo"><span class="nav__logo-l">L</span>umière</span>
+        <p>Wedding Planning & Creative Direction</p>
+        <p>San Luis Potosí · México</p>
+      </div>
+      <div class="footer__links">
+        <h4>Navegación</h4>
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="galeria.html">Galería</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer__contact">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/5214440000000">WhatsApp</a>
+        <a href="mailto:hola@lumiere.mx">hola@lumiere.mx</a>
+        <a href="https://instagram.com">@lumiere.mx</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Lumière · Todos los derechos reservados</p>
+      <p>Diseñado por <strong>Atlas Web</strong></p>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/galeria.js"></script>
+</body>
+</html>

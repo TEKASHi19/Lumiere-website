@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumière · Wedding Planning & Creative Direction</title>
+  <meta name="description" content="Bodas de destino y eventos únicos en México. Curación de momentos con elegancia y precisión." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <!-- Cursor personalizado -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Partículas de fondo -->
+  <canvas class="particles" id="particles"></canvas>
+
+  <!-- Navegación -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo">
+      <span class="nav__logo-l">L</span>umière
+    </a>
+    <button class="nav__burger" id="navBurger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html" class="nav__link active">Inicio</a></li>
+      <li><a href="servicios.html" class="nav__link">Servicios</a></li>
+      <li><a href="galeria.html" class="nav__link">Galería</a></li>
+      <li><a href="nosotros.html" class="nav__link">Nosotros</a></li>
+      <li><a href="contacto.html" class="nav__link nav__link--cta">Cotizar Boda</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1600&q=80" alt="Boda elegante" class="hero__img" />
+      <div class="hero__overlay"></div>
+    </div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal-up">Wedding Planning & Creative Direction</p>
+      <h1 class="hero__title reveal-up" style="animation-delay:.15s">
+        Cada amor<br />
+        <em>merece su</em><br />
+        historia.
+      </h1>
+      <p class="hero__sub reveal-up" style="animation-delay:.3s">
+        Curación de bodas de destino y eventos únicos en México.<br />
+        Precisión, elegancia, y atención obsesiva al detalle.
+      </p>
+      <div class="hero__actions reveal-up" style="animation-delay:.45s">
+        <a href="contacto.html" class="btn btn--gold">Comenzar</a>
+        <a href="galeria.html" class="btn btn--ghost">Ver Galería</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span>Desplazar</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Intro Statement -->
+  <section class="statement">
+    <div class="statement__inner">
+      <p class="statement__text reveal-up">
+        No planeamos bodas.<br />
+        <em>Creamos experiencias que se recuerdan toda la vida.</em>
+      </p>
+      <div class="statement__line"></div>
+    </div>
+  </section>
+
+  <!-- Servicios preview -->
+  <section class="services-preview">
+    <div class="services-preview__header reveal-up">
+      <span class="label">Lo que hacemos</span>
+      <h2>Servicios</h2>
+    </div>
+
+    <div class="services-preview__grid">
+      <a href="servicios.html" class="service-card reveal-up" style="animation-delay:.1s">
+        <div class="service-card__number">01</div>
+        <div class="service-card__img">
+          <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&q=80" alt="Planeación completa" />
+        </div>
+        <div class="service-card__body">
+          <h3>Planeación Completa</h3>
+          <p>Del concepto a la ejecución. Cada detalle, sin excepción.</p>
+          <span class="service-card__arrow">→</span>
+        </div>
+      </a>
+
+      <a href="servicios.html" class="service-card reveal-up" style="animation-delay:.2s">
+        <div class="service-card__number">02</div>
+        <div class="service-card__img">
+          <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&q=80" alt="Dirección creativa" />
+        </div>
+        <div class="service-card__body">
+          <h3>Dirección Creativa</h3>
+          <p>Identidad visual y narrativa estética de tu celebración.</p>
+          <span class="service-card__arrow">→</span>
+        </div>
+      </a>
+
+      <a href="servicios.html" class="service-card reveal-up" style="animation-delay:.3s">
+        <div class="service-card__number">03</div>
+        <div class="service-card__img">
+          <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=600&q=80" alt="Bodas de destino" />
+        </div>
+        <div class="service-card__body">
+          <h3>Bodas de Destino</h3>
+          <p>Tulum, San Miguel, Valle de Guadalupe y más.</p>
+          <span class="service-card__arrow">→</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="services-preview__footer reveal-up">
+      <a href="servicios.html" class="btn btn--outline">Ver todos los servicios</a>
+    </div>
+  </section>
+
+  <!-- Featured Work -->
+  <section class="featured">
+    <div class="featured__header reveal-up">
+      <span class="label">Trabajo selecto</span>
+      <h2>Bodas recientes</h2>
+    </div>
+
+    <div class="featured__grid">
+      <div class="featured__item featured__item--large reveal-up">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=900&q=80" alt="Boda en Tulum" />
+        <div class="featured__overlay">
+          <span class="featured__location">Tulum, Q. Roo</span>
+          <h3>Camila & Diego</h3>
+        </div>
+      </div>
+      <div class="featured__item reveal-up" style="animation-delay:.15s">
+        <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=600&q=80" alt="Boda en SLP" />
+        <div class="featured__overlay">
+          <span class="featured__location">San Luis Potosí</span>
+          <h3>Sofía & Mateo</h3>
+        </div>
+      </div>
+      <div class="featured__item reveal-up" style="animation-delay:.25s">
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&q=80" alt="Boda en Valle" />
+        <div class="featured__overlay">
+          <span class="featured__location">Valle de Guadalupe</span>
+          <h3>Ana & Luis</h3>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal-up" style="text-align:center; margin-top:3rem">
+      <a href="galeria.html" class="btn btn--outline">Ver galería completa</a>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="testimonials__inner">
+      <span class="label reveal-up">Lo que dicen</span>
+
+      <div class="testimonials__slider" id="testimonialsSlider">
+        <div class="testimonial active">
+          <p class="testimonial__text">"Lumière convirtió nuestra boda en algo mágico. Cada detalle fue exactamente lo que soñamos, pero mejor."</p>
+          <span class="testimonial__author">— Camila & Diego · Tulum</span>
+        </div>
+        <div class="testimonial">
+          <p class="testimonial__text">"La atención al detalle y la elegancia de todo el proceso nos dejó sin palabras. Absolutamente impecable."</p>
+          <span class="testimonial__author">— Sofía & Mateo · San Luis Potosí</span>
+        </div>
+        <div class="testimonial">
+          <p class="testimonial__text">"No solo organizaron nuestra boda, crearon una experiencia que nuestros invitados recuerdan hasta hoy."</p>
+          <span class="testimonial__author">— Ana & Luis · Valle de Guadalupe</span>
+        </div>
+      </div>
+
+      <div class="testimonials__dots" id="testimonialsDots">
+        <button class="dot active" data-index="0"></button>
+        <button class="dot" data-index="1"></button>
+        <button class="dot" data-index="2"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Final -->
+  <section class="cta-section">
+    <div class="cta-section__bg">
+      <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=1600&q=80" alt="CTA" />
+      <div class="cta-section__overlay"></div>
+    </div>
+    <div class="cta-section__content reveal-up">
+      <span class="label">¿Lista para empezar?</span>
+      <h2>Tu historia comienza aquí.</h2>
+      <p>Cuéntanos sobre tu boda ideal y creemos algo extraordinario juntos.</p>
+      <a href="contacto.html" class="btn btn--gold">Cotizar mi boda</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo"><span class="nav__logo-l">L</span>umière</span>
+        <p>Wedding Planning & Creative Direction</p>
+        <p>San Luis Potosí · México</p>
+      </div>
+      <div class="footer__links">
+        <h4>Navegación</h4>
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="galeria.html">Galería</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer__contact">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/5214440000000">WhatsApp</a>
+        <a href="mailto:hola@lumiere.mx">hola@lumiere.mx</a>
+        <a href="https://instagram.com">@lumiere.mx</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Lumière · Todos los derechos reservados</p>
+      <p>Diseñado por <strong>Atlas Web</strong></p>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

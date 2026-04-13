@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Servicios · Lumière Wedding Planning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/servicios.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+  <canvas class="particles" id="particles"></canvas>
+
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-l">L</span>umière</a>
+    <button class="nav__burger" id="navBurger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html" class="nav__link">Inicio</a></li>
+      <li><a href="servicios.html" class="nav__link active">Servicios</a></li>
+      <li><a href="galeria.html" class="nav__link">Galería</a></li>
+      <li><a href="nosotros.html" class="nav__link">Nosotros</a></li>
+      <li><a href="contacto.html" class="nav__link nav__link--cta">Cotizar Boda</a></li>
+    </ul>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="page-hero__bg">
+      <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1600&q=80" alt="Servicios" />
+      <div class="page-hero__overlay"></div>
+    </div>
+    <div class="page-hero__content">
+      <span class="label reveal-up">Lo que ofrecemos</span>
+      <h1 class="reveal-up" style="animation-delay:.1s">Nuestros<br /><em>Servicios</em></h1>
+    </div>
+  </section>
+
+  <!-- Servicios detalle -->
+  <section class="services-detail">
+
+    <div class="service-detail reveal-up">
+      <div class="service-detail__num">01</div>
+      <div class="service-detail__img">
+        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=700&q=80" alt="Planeación completa" />
+      </div>
+      <div class="service-detail__body">
+        <h2>Planeación <em>Completa</em></h2>
+        <p>Desde el primer concepto hasta el último detalle del día. Nos encargamos de cada aspecto de tu boda para que tú solo tengas que disfrutarlo.</p>
+        <ul class="service-detail__list">
+          <li>Coordinación completa de proveedores</li>
+          <li>Gestión de presupuesto y cronograma</li>
+          <li>Diseño y decoración personalizada</li>
+          <li>Coordinación del día del evento</li>
+          <li>Seguimiento post-evento</li>
+        </ul>
+        <a href="contacto.html" class="btn btn--gold">Cotizar este servicio</a>
+      </div>
+    </div>
+
+    <div class="service-detail service-detail--reverse reveal-up">
+      <div class="service-detail__num">02</div>
+      <div class="service-detail__img">
+        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=700&q=80" alt="Dirección creativa" />
+      </div>
+      <div class="service-detail__body">
+        <h2>Dirección <em>Creativa</em></h2>
+        <p>Definimos la identidad visual y narrativa estética de tu celebración. Cada elemento cuenta una historia coherente y elegante.</p>
+        <ul class="service-detail__list">
+          <li>Concept board y moodboard personalizado</li>
+          <li>Paleta de colores y materiales</li>
+          <li>Dirección de florería y ambientación</li>
+          <li>Curaduría de proveedores creativos</li>
+          <li>Supervisión de producción visual</li>
+        </ul>
+        <a href="contacto.html" class="btn btn--gold">Cotizar este servicio</a>
+      </div>
+    </div>
+
+    <div class="service-detail reveal-up">
+      <div class="service-detail__num">03</div>
+      <div class="service-detail__img">
+        <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=700&q=80" alt="Bodas de destino" />
+      </div>
+      <div class="service-detail__body">
+        <h2>Bodas de <em>Destino</em></h2>
+        <p>Experiencias exclusivas en los destinos más hermosos de México. Desde playas de Tulum hasta los viñedos de Valle de Guadalupe.</p>
+        <ul class="service-detail__list">
+          <li>Tulum & Riviera Maya</li>
+          <li>San Miguel de Allende</li>
+          <li>Valle de Guadalupe, Baja California</li>
+          <li>San Luis Potosí y alrededores</li>
+          <li>Destinos internacionales bajo consulta</li>
+        </ul>
+        <a href="contacto.html" class="btn btn--gold">Cotizar este servicio</a>
+      </div>
+    </div>
+
+    <div class="service-detail service-detail--reverse reveal-up">
+      <div class="service-detail__num">04</div>
+      <div class="service-detail__img">
+        <img src="https://images.unsplash.com/photo-1478146059778-26028b07395a?w=700&q=80" alt="Coordinación día de evento" />
+      </div>
+      <div class="service-detail__body">
+        <h2>Coordinación del <em>Gran Día</em></h2>
+        <p>¿Ya tienes todo planeado pero necesitas a alguien de confianza que lo ejecute? Nuestro equipo está contigo desde la preparación hasta el último baile.</p>
+        <ul class="service-detail__list">
+          <li>Coordinación y supervisión completa del día</li>
+          <li>Manejo de proveedores y logística</li>
+          <li>Gestión de imprevistos</li>
+          <li>Línea directa de comunicación</li>
+          <li>Reporte y cierre post-evento</li>
+        </ul>
+        <a href="contacto.html" class="btn btn--gold">Cotizar este servicio</a>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="faq__header reveal-up">
+      <span class="label">Preguntas frecuentes</span>
+      <h2>Lo que más nos <em>preguntan</em></h2>
+    </div>
+
+    <div class="faq__list">
+      <div class="faq__item reveal-up">
+        <button class="faq__question" aria-expanded="false">
+          ¿Con cuánta anticipación debo contratar sus servicios?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Recomendamos contactarnos con al menos 10-12 meses de anticipación para bodas de destino y 6-8 meses para bodas locales. Sin embargo, podemos evaluar proyectos con menos tiempo según disponibilidad.</p>
+        </div>
+      </div>
+
+      <div class="faq__item reveal-up" style="animation-delay:.1s">
+        <button class="faq__question" aria-expanded="false">
+          ¿Trabajan con presupuestos específicos?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Sí. Durante nuestra primera consulta definimos el presupuesto total y trabajamos para optimizar cada peso sin sacrificar la calidad y elegancia que caracteriza a Lumière.</p>
+        </div>
+      </div>
+
+      <div class="faq__item reveal-up" style="animation-delay:.2s">
+        <button class="faq__question" aria-expanded="false">
+          ¿Qué destinos cubren en México?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Nuestros destinos principales son Tulum, Riviera Maya, San Miguel de Allende, Valle de Guadalupe y San Luis Potosí. También podemos coordinar bodas en otros destinos nacionales e internacionales bajo consulta.</p>
+        </div>
+      </div>
+
+      <div class="faq__item reveal-up" style="animation-delay:.3s">
+        <button class="faq__question" aria-expanded="false">
+          ¿Cómo es el proceso para comenzar?
+          <span class="faq__icon">+</span>
+        </button>
+        <div class="faq__answer">
+          <p>Todo comienza con una consulta inicial sin costo donde nos conocemos, entendemos tu visión y evaluamos si somos el equipo ideal para tu boda. Si hay conexión, enviamos propuesta detallada en 48 horas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-section__bg">
+      <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=1600&q=80" alt="CTA" />
+      <div class="cta-section__overlay"></div>
+    </div>
+    <div class="cta-section__content reveal-up">
+      <span class="label">¿Lista para empezar?</span>
+      <h2>Tu historia comienza aquí.</h2>
+      <p>Cuéntanos sobre tu boda ideal y creemos algo extraordinario juntos.</p>
+      <a href="contacto.html" class="btn btn--gold">Cotizar mi boda</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo"><span class="nav__logo-l">L</span>umière</span>
+        <p>Wedding Planning & Creative Direction</p>
+        <p>San Luis Potosí · México</p>
+      </div>
+      <div class="footer__links">
+        <h4>Navegación</h4>
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="galeria.html">Galería</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer__contact">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/5214440000000">WhatsApp</a>
+        <a href="mailto:hola@lumiere.mx">hola@lumiere.mx</a>
+        <a href="https://instagram.com">@lumiere.mx</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Lumière · Todos los derechos reservados</p>
+      <p>Diseñado por <strong>Atlas Web</strong></p>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/servicios.js"></script>
+</body>
+</html>

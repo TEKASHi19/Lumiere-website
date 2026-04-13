@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nosotros · Lumière Wedding Planning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/nosotros.css" />
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+  <canvas class="particles" id="particles"></canvas>
+
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-l">L</span>umière</a>
+    <button class="nav__burger" id="navBurger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html" class="nav__link">Inicio</a></li>
+      <li><a href="servicios.html" class="nav__link">Servicios</a></li>
+      <li><a href="galeria.html" class="nav__link">Galería</a></li>
+      <li><a href="nosotros.html" class="nav__link active">Nosotros</a></li>
+      <li><a href="contacto.html" class="nav__link nav__link--cta">Cotizar Boda</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero__bg">
+      <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=1600&q=80" alt="Nosotros" />
+      <div class="page-hero__overlay"></div>
+    </div>
+    <div class="page-hero__content">
+      <span class="label reveal-up">Quiénes somos</span>
+      <h1 class="reveal-up" style="animation-delay:.1s">Sobre<br /><em>Lumière</em></h1>
+    </div>
+  </section>
+
+  <!-- Filosofía -->
+  <section class="philosophy">
+    <div class="philosophy__inner">
+      <div class="philosophy__text reveal-up">
+        <span class="label">Nuestra filosofía</span>
+        <h2>Creemos que cada boda es una <em>obra de arte</em></h2>
+        <p>En Lumière no solo organizamos eventos — curamos experiencias. Cada detalle, cada flor, cada momento es elegido con intención y precisión para reflejar quiénes son tú y tu pareja.</p>
+        <p>Nacimos en San Luis Potosí con la misión de llevar bodas de nivel internacional a parejas mexicanas que merecen lo mejor.</p>
+      </div>
+      <div class="philosophy__img reveal-up" style="animation-delay:.2s">
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=700&q=80" alt="Filosofía Lumière" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Números -->
+  <section class="numbers">
+    <div class="numbers__grid">
+      <div class="number-item reveal-up">
+        <span class="number-item__val" data-target="120">0</span>
+        <span class="number-item__label">Bodas realizadas</span>
+      </div>
+      <div class="number-item reveal-up" style="animation-delay:.1s">
+        <span class="number-item__val" data-target="8">0</span>
+        <span class="number-item__label">Años de experiencia</span>
+      </div>
+      <div class="number-item reveal-up" style="animation-delay:.2s">
+        <span class="number-item__val" data-target="12">0</span>
+        <span class="number-item__label">Destinos en México</span>
+      </div>
+      <div class="number-item reveal-up" style="animation-delay:.3s">
+        <span class="number-item__val" data-target="98">0</span>
+        <span class="number-item__label">% Satisfacción</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipo -->
+  <section class="team">
+    <div class="team__header reveal-up">
+      <span class="label">Las personas detrás</span>
+      <h2>Nuestro <em>Equipo</em></h2>
+    </div>
+    <div class="team__grid">
+      <div class="team-card reveal-up">
+        <div class="team-card__img">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80" alt="Directora" />
+        </div>
+        <h3>Valentina Reyes</h3>
+        <span>Fundadora & Directora Creativa</span>
+        <p>Más de 8 años cubriendo bodas de destino en México y Europa. Su ojo estético y atención al detalle son inigualables.</p>
+      </div>
+      <div class="team-card reveal-up" style="animation-delay:.15s">
+        <div class="team-card__img">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=400&q=80" alt="Coordinadora" />
+        </div>
+        <h3>Andrea Solís</h3>
+        <span>Coordinadora Senior</span>
+        <p>Especialista en logística y manejo de proveedores. Ha coordinado más de 60 bodas sin un solo contratiempo.</p>
+      </div>
+      <div class="team-card reveal-up" style="animation-delay:.3s">
+        <div class="team-card__img">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="Director de Arte" />
+        </div>
+        <h3>Emilio Torres</h3>
+        <span>Director de Arte & Florería</span>
+        <p>Formado en diseño floral en París. Transforma los espacios con instalaciones que combinan naturaleza y elegancia.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Valores -->
+  <section class="values">
+    <div class="values__header reveal-up">
+      <span class="label">Lo que nos define</span>
+      <h2>Nuestros <em>Valores</em></h2>
+    </div>
+    <div class="values__grid">
+      <div class="value-card reveal-up">
+        <div class="value-card__icon">✦</div>
+        <h3>Excelencia</h3>
+        <p>No existe el "suficientemente bueno". Cada elemento debe ser perfecto.</p>
+      </div>
+      <div class="value-card reveal-up" style="animation-delay:.1s">
+        <div class="value-card__icon">◇</div>
+        <h3>Intención</h3>
+        <p>Cada decisión tiene un por qué. Nada es accidental en una boda Lumière.</p>
+      </div>
+      <div class="value-card reveal-up" style="animation-delay:.2s">
+        <div class="value-card__icon">○</div>
+        <h3>Confianza</h3>
+        <p>Tu día más importante merece al equipo en quien más puedes confiar.</p>
+      </div>
+      <div class="value-card reveal-up" style="animation-delay:.3s">
+        <div class="value-card__icon">△</div>
+        <h3>Creatividad</h3>
+        <p>Cada boda es única. Nunca repetimos un concepto, siempre innovamos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-section__bg">
+      <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=1600&q=80" alt="CTA" />
+      <div class="cta-section__overlay"></div>
+    </div>
+    <div class="cta-section__content reveal-up">
+      <span class="label">¿Lista para empezar?</span>
+      <h2>Tu historia comienza aquí.</h2>
+      <p>Cuéntanos sobre tu boda ideal y creemos algo extraordinario juntos.</p>
+      <a href="contacto.html" class="btn btn--gold">Cotizar mi boda</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo"><span class="nav__logo-l">L</span>umière</span>
+        <p>Wedding Planning & Creative Direction</p>
+        <p>San Luis Potosí · México</p>
+      </div>
+      <div class="footer__links">
+        <h4>Navegación</h4>
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="galeria.html">Galería</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer__contact">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/5214440000000">WhatsApp</a>
+        <a href="mailto:hola@lumiere.mx">hola@lumiere.mx</a>
+        <a href="https://instagram.com">@lumiere.mx</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Lumière · Todos los derechos reservados</p>
+      <p>Diseñado por <strong>Atlas Web</strong></p>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/nosotros.js"></script>
+</body>
+</html>
