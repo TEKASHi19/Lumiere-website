@@ -1,0 +1,262 @@
+/* ==============================================
+   LUMIÈRE — NOSOTROS CSS
+   ============================================== */
+
+/* Filosofía */
+.philosophy {
+  padding: 7rem clamp(1.5rem, 5vw, 6rem);
+  background: var(--black);
+}
+
+.philosophy__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.philosophy__text h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 300;
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
+}
+
+.philosophy__text em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.philosophy__text p {
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.85;
+  margin-bottom: 1rem;
+}
+
+.philosophy__img {
+  overflow: hidden;
+  height: 500px;
+  position: relative;
+}
+
+.philosophy__img::before {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  border: 1px solid var(--gold);
+  transform: translate(12px, 12px);
+  z-index: 0;
+  pointer-events: none;
+  transition: transform .4s ease;
+}
+
+.philosophy__img:hover::before {
+  transform: translate(6px, 6px);
+}
+
+.philosophy__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+  transition: transform .8s ease;
+  filter: brightness(.85) saturate(.9);
+}
+
+.philosophy__img:hover img {
+  transform: scale(1.03);
+}
+
+/* Números */
+.numbers {
+  padding: 5rem clamp(1.5rem, 5vw, 6rem);
+  background: var(--dark);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.numbers__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  text-align: center;
+}
+
+.number-item__val {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 300;
+  color: var(--gold);
+  line-height: 1;
+  margin-bottom: .5rem;
+}
+
+.number-item__label {
+  display: block;
+  font-size: .78rem;
+  font-weight: 500;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Equipo */
+.team {
+  padding: 7rem clamp(1.5rem, 5vw, 6rem);
+  background: var(--black);
+}
+
+.team__header {
+  margin-bottom: 3.5rem;
+}
+
+.team__header h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 300;
+}
+
+.team__header em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.team__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.team-card {
+  position: relative;
+}
+
+.team-card__img {
+  height: 340px;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.team-card__img::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(8,8,8,.5), transparent 50%);
+}
+
+.team-card__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s ease;
+  filter: brightness(.85) grayscale(.2);
+}
+
+.team-card:hover .team-card__img img {
+  transform: scale(1.04);
+  filter: brightness(.9) grayscale(0);
+}
+
+.team-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: .3rem;
+}
+
+.team-card span {
+  display: block;
+  font-size: .72rem;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: .75rem;
+}
+
+.team-card p {
+  color: var(--muted);
+  font-size: .85rem;
+  line-height: 1.75;
+}
+
+/* Valores */
+.values {
+  padding: 7rem clamp(1.5rem, 5vw, 6rem);
+  background: var(--dark);
+}
+
+.values__header {
+  margin-bottom: 3rem;
+}
+
+.values__header h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 300;
+}
+
+.values__header em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.values__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.value-card {
+  background: var(--dark2);
+  padding: 2.5rem 2rem;
+  transition: background var(--transition);
+}
+
+.value-card:hover {
+  background: var(--dark3);
+}
+
+.value-card__icon {
+  font-size: 1.5rem;
+  color: var(--gold);
+  margin-bottom: 1.25rem;
+  display: block;
+}
+
+.value-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 400;
+  margin-bottom: .75rem;
+}
+
+.value-card p {
+  color: var(--muted);
+  font-size: .85rem;
+  line-height: 1.75;
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  .numbers__grid { grid-template-columns: repeat(2, 1fr); }
+  .team__grid { grid-template-columns: 1fr 1fr; }
+  .values__grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 820px) {
+  .philosophy__inner { grid-template-columns: 1fr; }
+  .philosophy__img { height: 320px; }
+  .team__grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 560px) {
+  .numbers__grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+  .values__grid { grid-template-columns: 1fr; }
+}
