@@ -1,0 +1,186 @@
+/* ==============================================
+   LUMIÈRE — CONTACTO CSS
+   ============================================== */
+
+.contact-section {
+  padding: 6rem clamp(1.5rem, 5vw, 6rem);
+  background: var(--black);
+}
+
+.contact-section__inner {
+  display: grid;
+  grid-template-columns: .9fr 1.4fr;
+  gap: 5rem;
+  align-items: start;
+}
+
+/* Info lateral */
+.contact-info h2 {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 300;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+}
+
+.contact-info em {
+  font-style: italic;
+  color: var(--gold);
+}
+
+.contact-info > p {
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+}
+
+.contact-info__items {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.contact-info__item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.contact-info__icon {
+  color: var(--gold);
+  font-size: 1rem;
+  margin-top: .1rem;
+  flex-shrink: 0;
+}
+
+.contact-info__item strong {
+  display: block;
+  font-size: .72rem;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: .25rem;
+}
+
+.contact-info__item a,
+.contact-info__item span {
+  font-size: .9rem;
+  color: var(--white);
+  transition: color var(--transition);
+}
+
+.contact-info__item a:hover { color: var(--gold); }
+
+.contact-info__note {
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+}
+
+.contact-info__note p {
+  font-size: .82rem;
+  color: var(--muted);
+  margin-bottom: .3rem;
+  line-height: 1.6;
+}
+
+.contact-info__note p:last-child { margin-bottom: 0; }
+
+.contact-info__note strong { color: var(--gold); }
+
+/* Formulario */
+.contact-form {
+  background: var(--dark);
+  border: 1px solid var(--line);
+  padding: 2.5rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  margin-bottom: 1.25rem;
+}
+
+.form-group label {
+  font-size: .72rem;
+  font-weight: 500;
+  letter-spacing: .15em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  background: rgba(255,255,255,.04);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 2px;
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: .9rem;
+  padding: .85rem 1rem;
+  transition: border-color var(--transition), background var(--transition);
+  outline: none;
+  width: 100%;
+  -webkit-appearance: none;
+}
+
+.form-group select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%23c9a84c' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  padding-right: 2.5rem;
+  cursor: none;
+}
+
+.form-group select option {
+  background: var(--dark2);
+  color: var(--white);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--gold);
+  background: rgba(201,168,76,.05);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: rgba(245,240,232,.25);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+.form-note {
+  text-align: center;
+  font-size: .75rem;
+  color: var(--muted);
+  margin-top: 1rem;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  .contact-section__inner {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .form-row { grid-template-columns: 1fr; }
+  .contact-form { padding: 1.5rem; }
+}
